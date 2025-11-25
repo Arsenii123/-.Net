@@ -1,0 +1,14 @@
+C:\Users\PC\OneDrive\Desktop\.Net\Homework13\bin\Debug\net9.0\Homework13.exe
+C:\Users\PC\OneDrive\Desktop\.Net\Homework13\bin\Debug\net9.0\Homework13.deps.json
+C:\Users\PC\OneDrive\Desktop\.Net\Homework13\bin\Debug\net9.0\Homework13.runtimeconfig.json
+C:\Users\PC\OneDrive\Desktop\.Net\Homework13\bin\Debug\net9.0\Homework13.dll
+C:\Users\PC\OneDrive\Desktop\.Net\Homework13\bin\Debug\net9.0\Homework13.pdb
+C:\Users\PC\OneDrive\Desktop\.Net\Homework13\obj\Debug\net9.0\Homework13.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\OneDrive\Desktop\.Net\Homework13\obj\Debug\net9.0\Homework13.AssemblyInfoInputs.cache
+C:\Users\PC\OneDrive\Desktop\.Net\Homework13\obj\Debug\net9.0\Homework13.AssemblyInfo.cs
+C:\Users\PC\OneDrive\Desktop\.Net\Homework13\obj\Debug\net9.0\Homework13.csproj.CoreCompileInputs.cache
+C:\Users\PC\OneDrive\Desktop\.Net\Homework13\obj\Debug\net9.0\Homework13.dll
+C:\Users\PC\OneDrive\Desktop\.Net\Homework13\obj\Debug\net9.0\refint\Homework13.dll
+C:\Users\PC\OneDrive\Desktop\.Net\Homework13\obj\Debug\net9.0\Homework13.pdb
+C:\Users\PC\OneDrive\Desktop\.Net\Homework13\obj\Debug\net9.0\Homework13.genruntimeconfig.cache
+C:\Users\PC\OneDrive\Desktop\.Net\Homework13\obj\Debug\net9.0\ref\Homework13.dll
